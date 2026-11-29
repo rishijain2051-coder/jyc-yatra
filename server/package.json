@@ -1,0 +1,10 @@
+{
+  "name": "jyc-yatra-server",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node engine.test.mjs && node smoke.test.mjs"
+  }
+}

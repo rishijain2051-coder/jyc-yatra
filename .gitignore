@@ -1,0 +1,22 @@
+# Secrets: never commit
+server/data/
+android/keystore/
+android/keystore.properties
+*.jks
+*.keystore
+
+# Build output and generated copies
+dist/
+android/.gradle/
+android/build/
+android/app/build/
+android/app/src/main/assets/www/
+android/local.properties
+android/.kotlin/
+
+# Local tooling
+.claude/
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
